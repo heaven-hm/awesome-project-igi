@@ -77,7 +77,7 @@ Projects providing enhanced visual fidelity, modern textures, updated lighting, 
 Ahead-of-Time (AOT) static binary recompilations translating original compiled x86 machine instructions into native C/C++ or WebAssembly source code.
 
 - **[igi-recomp](https://github.com/HenryKun55/igi-recomp)** `C` `x86-to-C` `AOT` — Ahead-of-Time static binary recompilation of retail `IGI.exe` (2000) into portable C. 100% playable game logic, uncapped 60+ FPS, widescreen FOV, Direct3D 7 to OpenGL, and FFmpeg video playback. Runs on macOS (Apple Silicon ARM64), PS Vita, and PC. By [@HenryKun55](https://github.com/HenryKun55).
-- **[IGI 2: Covert Strike Web Recomp](https://iglweb-olive.vercel.app/)** `C` `AOT` `WebGPU` `Multiplayer` — Static binary recompilation of retail x86 `igi2.exe` into portable C via Ghidra and custom tooling (31,547 recovered functions, ~1.3M instructions), targeting WebGPU (with 1v1 online multiplayer) and macOS ARM64. By [@swampodsarkar321](https://github.com/swampodsarkar321) ([repo](https://github.com/swampodsarkar321/IGI-WEB)).
+- **[IGI 2: Covert Strike Web Recomp](https://iglweb-olive.vercel.app/)** `C` `AOT` `WebGPU` `Multiplayer` — Static binary recompilation of retail x86 `igi2.exe` into portable C via Ghidra and custom tooling (31,547 recovered functions, ~1.3M instructions), targeting WebGPU (with 1v1 online multiplayer) and macOS ARM64. By [@swampodsarkar321](https://github.com/swampodsarkar321/IGI-WEB).
 - **[project-igi-browser (ReComp)](https://github.com/sagarinfosec/project-igi-browser)** `Wasm` `AOT` — Static binary recompiled web browser port running Project I.G.I. with recompiled source logic ([demo](https://igi.sagarinfosec.site)). By [@sagarinfosec](https://github.com/sagarinfosec).
 
 ---
@@ -86,6 +86,7 @@ Ahead-of-Time (AOT) static binary recompilations translating original compiled x
 
 Projects focused on source code recovery, Ghidra decompilation, and function-by-function matching against the original retail binary.
 
+- **[project-igi-decomp](https://github.com/heaven-hm/project-igi-decomp)** `C11` `Ghidra` `5,724 Functions` `macOS / Linux / Windows` — Reconstruction of the US retail *Project I.G.I.: I'm Going In* (2000) executable as readable C source, with 5,724 recovered functions and a portable SDL2/OpenGL runtime. The project compiles the recovered source catalog and runs the game across macOS, Linux, and Windows; 1,215 ABI-verified functions currently execute through direct native C11 dispatch, with remaining functions handled by the recompiled execution path. By [@heaven-hm](https://github.com/heaven-hm).
 - **[IGI-RE](https://github.com/slickdaddyy/IGI-RE)** `C` `Ghidra` `1:1 Matching` — Decompilation and reverse engineering project targeting retail `IGI.exe` (2000), rewriting game functions into clean, human-readable C with structure recovery and game loop analysis. By [@slickdaddyy](https://github.com/slickdaddyy).
 - **[igi2-decomp](https://github.com/ShahriyarB/igi2-decomp)** `C++` `Decompilation` — Reverse engineering and decompilation project targeting the *I.G.I.-2: Covert Strike* executable. Focuses on data structure recovery, calling conventions, and engine subsystems. By [@ShahriyarB](https://github.com/ShahriyarB).
 
