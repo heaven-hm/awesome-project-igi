@@ -30,6 +30,16 @@ A curated directory of awesome reverse engineering (RE), static recompilations, 
 >
 > ---
 >
+> ### 🔬 **[Project I.G.I. Reversed](https://github.com/heaven-hm/project-igi-reversed)** (Hybrid Decomp + Recomp) • [GitHub Repository](https://github.com/heaven-hm/project-igi-reversed)
+>
+> **Project I.G.I. Reversed** is the unique **hybrid decompilation + static recompilation** of *Project I.G.I.: I'm Going In* (2000) — readable recovered C11 source combined with a recompiled x86 fallback runtime:
+> - 🧩 **5,724 recovered C11 functions** — 5,459 named (95.2%), 305,402 lines across 102 modules.
+> - ⚙️ **1,665 active direct-native C11 hooks (29.1%)** — remaining functions run through the recompiled fallback, so the game stays playable while native coverage grows.
+> - 🖥️ **macOS, Linux & Windows** — portable SDL2/OpenGL runtime, playable on macOS at ~30 FPS in hybrid mode.
+> - 💿 **Bring your own game** — requires your own US retail v1.0 `IGI.EXE`; no original binary or assets distributed.
+>
+> ---
+>
 > ### ⚡ **[OpenIGI](https://openigi.com/)** (Remastered Version by ShahriyarB) • [GitHub Repository](https://github.com/OpenIGI/OpenIGI)
 >
 > **OpenIGI** is a state-of-the-art **Multi-Game Remastered Engine** built in C# on .NET 10 featuring:
@@ -94,8 +104,9 @@ Projects focused on source code recovery, Ghidra decompilation, and function-by-
 
 ## Hybrid
 
-Projects combining multiple techniques (such as static recompilation paired with custom ARM assembly kernels, or native wrappers over Web pipelines).
+Projects combining multiple techniques (such as decompilation paired with static recompilation, static recompilation paired with custom ARM assembly kernels, or native wrappers over Web pipelines).
 
+- **[Project I.G.I. Reversed](https://github.com/heaven-hm/project-igi-reversed)** `C11` `Hybrid Decomp + Recomp` `5,724 Functions` `macOS / Linux / Windows` — The unique hybrid: a readable C11 decompilation/source reconstruction of the US retail *Project I.G.I.: I'm Going In* (2000) executable (5,724 recovered functions, 95.2% named, 305,402 lines across 102 modules) combined with a static recompilation runtime. 1,665 functions (29.1%) execute as active direct-native C11 hooks, with the rest handled by the recompiled x86 fallback. Portable SDL2/OpenGL, playable on macOS at ~30 FPS in hybrid mode; requires your own US retail v1.0 `IGI.EXE`, no assets distributed. By [@heaven-hm](https://github.com/heaven-hm).
 - **[IGI Vita](https://github.com/HenryKun55/igi-vita)** `C` `ARM Assembly` `vitaGL` `Handheld` — Hybrid native PlayStation Vita / PSTV port combining static recompilation with hand-tuned ARM assembly routines for terrain, skinning, and culling. Locked 30 FPS at 444 MHz, dual-analog stick controls, front touchscreen aiming, rear touchpad scope zoom, and widescreen options. By [@HenryKun55](https://github.com/HenryKun55).
 
 ---
